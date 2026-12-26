@@ -1,0 +1,3 @@
+# Optional dependencies for python/webcam_diagnostics.py.
+# Note: python/export_enhancer.py uses ONLY the Python standard library!
+opencv-python>=4.9.0
